@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BadPass
 
 A shared password manager that uses GitHub as a backend for syncing. All passwords are encrypted with AES256, and each user has their own password that encrypts/decrypts the shared master key.
@@ -134,3 +135,6 @@ The database is stored as `passwords.json` with the following structure:
 
 MIT License
 
+=======
+# badpass
+>>>>>>> a13d9714cf5513a840f357ff08689d175c4c82a3
